@@ -1,2 +1,2 @@
-# glowria skin care
-.
+# Glowria skin care
+
